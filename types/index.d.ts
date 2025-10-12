@@ -1,7 +1,5 @@
-import type { HoaContext } from 'hoa'
+import type { HoaMiddleware } from 'hoa'
 
-export type TimeoutMiddleware = (ctx: HoaContext, next: () => Promise<void>) => Promise<void>
-
-export function timeout(duration: number): TimeoutMiddleware
+export function timeout(duration: number): HoaMiddleware
 
 export default timeout
